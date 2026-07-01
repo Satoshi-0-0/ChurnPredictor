@@ -16,7 +16,7 @@ Given a player's behavioral data, ChurnPredictor classifies their engagement as:
 
 ## Results
 
-- **Dataset:** 40,034 real player records
+- **Dataset:** 40,034 real player records - from Kraggle.
 - **Test Accuracy:** 84.68%
 - **Model:** Deep Neural Network (10 → 64 → 32 → 3)
 
@@ -27,7 +27,7 @@ Given a player's behavioral data, ChurnPredictor classifies their engagement as:
 ```
 ChurnPredictor/
 ├── data/
-│   └── online_gaming_behavior_dataset.csv
+│   └── online_gaming_behavior_dataset.csv (from Kraggle)
 ├── model/
 │   ├── model.py        # Neural network architecture
 │   └── train.py        # Training loop
