@@ -6,43 +6,43 @@ ChurnPredictor is an end-to-end deep-learning project that classifies player eng
 
 The project was built to explore a practical game-AI question: Can behavioral signals reveal when a player is at risk of disengaging? Accurate early classification could help game teams investigate retention problems, adapt experiences, and design more informed player-support strategies.
 
-Project highlights
+Project highlights:
 
 
 
 
 
-Dataset
+Dataset:
 
 40,034 player-behavior records
 
-Task
+Task:
 
 Three-class player engagement classification
 
-Model
+Model:
 
 PyTorch feed-forward neural network
 
-Architecture
+Architecture:
 
 10 → 64 → 32 → 3
 
-Best result
+Best result:
 
 84.68% test accuracy on unseen data
 
-Core stack
+Core stack:
 
 Python, PyTorch, pandas, scikit-learn, Matplotlib
 
-The problem
+The problem:
 
 Player churn is rarely caused by a single event. It develops through patterns in playtime, session behavior, progression, spending, difficulty, genre preference, and overall engagement. Those signals are useful only after they have been cleaned, encoded, scaled, and presented to a model in a consistent form.
 
 This project frames the problem as supervised multi-class classification. Given ten processed player features, the network predicts one of three engagement outcomes. The goal is not merely to fit the training data, but to build a repeatable pipeline and measure performance on a held-out test set.
 
-Dataset
+Dataset:
 
 The model is trained on a Kaggle gaming-behavior dataset containing 40,034 player records. The source data combines numerical behavior signals with categorical player and game attributes.
 
@@ -81,7 +81,7 @@ Track learning — loss and validation performance are recorded across epochs to
 
 Evaluate — the trained model predicts the test set, with accuracy and a confusion matrix used to inspect generalization and class-level errors.
 
-Neural-network architecture
+Neural-network architecture:
 
 The classifier uses a compact fully connected architecture:
 
@@ -127,7 +127,7 @@ Tracking model behavior over time rather than reporting only the final epoch
 
 Connecting an ML classification task to a real game-development problem: player engagement and retention
 
-Repository structure
+Repository structure:
 
 The codebase separates the main responsibilities of the ML workflow:
 
@@ -138,7 +138,7 @@ ChurnPredictor/
 ├── evaluate.py           # Test metrics and evaluation output
 └── README.md             # Project overview and usage
 
-Run locally
+Run locally:
 
 git clone https://github.com/Satoshi-0-0/ChurnPredictor.git
 cd ChurnPredictor
@@ -173,8 +173,9 @@ add a small prediction interface for testing individual player profiles; and
 
 use feature attribution to explain which behavioral signals influence each prediction.
 
-Why it matters
+Why it matters:
 
 ChurnPredictor is the first step toward a broader game-AI goal: systems that understand player behavior and adapt intelligently. The same foundations—behavior modeling, state classification, evaluation, and explainability—can later support dynamic difficulty, personalized content, smarter NPC systems, and retention-aware game design.
 
 Built by Arun S as a practical exploration of machine learning for game systems.
+With ChatGPT Assisted Development.
