@@ -1,6 +1,6 @@
-ChurnPredictor
+ChurnPredictor:
 
-Predicting player disengagement from gameplay behavior with PyTorch
+Predicting player disengagement from gameplay behavior with PyTorch.
 
 ChurnPredictor is an end-to-end deep-learning project that classifies player engagement outcomes from real gaming-behavior data. It turns raw player records into model-ready features, trains a multi-class neural network, and evaluates how well the learned patterns generalize to unseen players.
 
